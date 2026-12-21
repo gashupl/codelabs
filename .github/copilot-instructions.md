@@ -4,7 +4,7 @@ description: 'Coding conventions for C# files'
 
 ---
 # Repository instructions
-- Before modifying or creating files, review the repository's instruction files, including files in `.github/instructions/`.
+- Before any code changes, enumerate and read applicable repository instruction files under `.github/instructions` relative to repository root, even if the terminal's current directory differs from the repo root.
 - Follow any instruction files whose `applyTo` patterns match the paths being changed.
 
 # Copilot Instructions
