@@ -10,7 +10,7 @@ description: 'Coding conventions for C# files'
 # Copilot Instructions
 
 ## General Guidelines
-- Before modifying or creating any files, inspect all repository instruction files under `.github/instructions/` and apply those whose `applyTo` patterns match the target paths; do not assume there are none based on a broad file search.
+- Before modifying or creating any files, explicitly enumerate and read all repository instruction files under `.github/instructions/` and apply matching `applyTo` rules; do not conclude the directory is empty from a broad file search that returns no results.
 - Follow any instruction files whose `applyTo` patterns match the paths being changed.
 
 ## Code Style
